@@ -6,7 +6,7 @@ FZH Quest is the Windows program that installs and updates the Meta Quest versio
 >
 > It is not affiliated with or endorsed by First Contact Entertainment, Sony Interactive Entertainment or Meta Platforms. Firewall Zero Hour, PlayStation, PlayStation VR and Meta Quest are trademarks of their respective owners, named only to identify the game and hardware this software works with. All other trademarks and copyrights belong to their respective owners.
 >
-> The software is provided as is, without warranties of any kind. Rights holders can get in touch through the repository owner's GitHub profile.
+> The software is provided as is, without warranties of any kind.
 
 ## What is in this repository
 
